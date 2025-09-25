@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<style>
+			img {
+				position: relative;
+				left: 77%;
+			}
+			.flex {
+				display: flex;
+				flex-direction: row;
+				width: max-content;
+			}
+			.flex1 {
+				display: flex;
+				flex-direction: column;
+			}
+			div {
+				margin: auto;
+				padding: 20px;
+			}
+			.bleu {
+				border: solid white;
+				background-color: rgb(255, 255, 255);
+				border-top-color: #44d3d2;
+				width: max-content;
+				box-shadow: 0px 15px 30px -11px #83a6d280;
+				border-radius: 8px;
+				height: max-content;
+			}
+			.rouge {
+				border: solid white;
+				background-color: rgb(255, 255, 255);
+				border-top-color: #ea5454;
+				width: max-content;
+				box-shadow: 0px 15px 30px -11px #83a6d280;
+				border-radius: 8px;
+			}
+			.jaune {
+				border: solid white;
+				background-color: rgb(255, 255, 255);
+				border-top-color: #fcae4a;
+				width: max-content;
+				box-shadow: 0px 15px 30px -11px #83a6d280;
+				border-radius: 8px;
+				flex-direction: column;
+			}
+			.bleufoncer {
+				border: solid white;
+				background-color: rgb(255, 255, 255);
+				border-top-color: #549ef2;
+				width: max-content;
+				box-shadow: 0px 15px 30px -11px #83a6d280;
+				border-radius: 8px;
+				flex-direction: row;
+				height: max-content;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="flex">
+			<div class="bleu">
+				<h1>Supervisor</h1>
+				<p>Monitors activity to identify project</p>
+				<p>roadblocks</p>
+				<img src="030-search.png" />
+			</div>
+
+			<div class="flex1">
+				<div class="rouge">
+					<h1>Team Builder</h1>
+					<p>Scans our talent network to create the</p>
+					<p>optimal team for your project</p>
+					<img src="002-homepage.png" />
+				</div>
+				<div class="jaune">
+					<h1>Karma</h1>
+					<p>Regularly evaluates our talent to ensure</p>
+					<p>quality</p>
+					<img src="009-idea.png" />
+				</div>
+			</div>
+			<div class="bleufoncer">
+				<h1>Calculator</h1>
+				<p>Uses data from past projects to provide</p>
+				<p>better delivery estimates</p>
+				<img src="045-software.png" />
+			</div>
+		</div>
+	</body>
+</html>
